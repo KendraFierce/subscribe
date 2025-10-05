@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subscribe to Notifications</title>
+  <script src="https://cdn.onesignal.com/sdks/OneSignalSDK.js" async=""></script>
+  <script>
+    window.OneSignal = window.OneSignal || [];
+    OneSignal.push(function() {
+      OneSignal.init({
+        appId: "36b91676-4a8f-43e5-87d1-02ff488aabf2",
+        allowLocalhostAsSecureOrigin: true
+      });
+
+      // Automatically prompt for push notifications
+      OneSignal.registerForPushNotifications();
+    });
+  </script>
+</head>
+<body>
+  <h1>Subscribe to Notifications</h1>
+  <p>If you see a prompt, please allow notifications to stay updated.</p>
+</body>
+</html>
